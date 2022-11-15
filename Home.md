@@ -1,1 +1,5 @@
-Welcome to the serveur wiki!
+# Accueil
+
+## Diagrammes
+
+[Diagramme de classes](Diagramme-de-classes)
