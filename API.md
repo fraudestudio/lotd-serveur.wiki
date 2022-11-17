@@ -14,8 +14,8 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Méthode: `POST`
 + Aucune authentification
 + Aucun paramètre
-+ Contenu: formulaire HTML avec les champs `username`, `email` et `captcha` (le jeton d'API reCAPTCHA)
-+ Aucune réponse (le succès de la requête est indiqué par le statut HTTP 202 « Accepté »)
++ Contenu au format JSON: un champ `Username`,  un champ `Email` et un champ `Captcha` (le jeton d'API reCAPTCHA)
++ Aucune réponse (le succès de la requête est indiqué par le statut HTTP 201 « Créé »)
 
 ### Connexion
 
@@ -44,7 +44,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Authentification basique
 + Aucun paramètre
 + Contenu: la nouvelle addresse mail
-+ Aucune réponse (un statut de 202 indique le succès)
++ Aucune réponse (le succès de la requête est indiqué par le statut HTTP 204 « Aucun contenu »)
 
 ### Modification du mot de passe
 
@@ -53,7 +53,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Authentification basique
 + Aucun paramètre
 + Contenu: le nouveau mot de passe
-+ Aucune réponse (un statut de 202 indique le succès)
++ Aucune réponse (un statut de 204 indique le succès)
 
 ### Déconnexion
 
@@ -62,13 +62,23 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Authentification par jeton
 + Aucun paramètre
 + Aucun contenu
-+ Aucune réponse (un statut de 202 indique le succès)
++ Aucune réponse (un statut de 204 indique le succès)
 
 ## Univers
 
+### Créer un univers
+
++ Endpoint: `/universe/create`
++ Méthode `POST`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu au format JSON: un champ `Name` et un champ `Password`
+  qui peut être `null` si l'univers est public
++ Aucune réponse (un statut de 201 indique le succès)
+
 ### Récupérer la liste des univers
 
-+ Endpoint: `/world/all`
++ Endpoint: `/universe/all`
 + Méthode: `GET`
 + Authentification par jeton
 + Aucun paramètre
@@ -78,7 +88,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Récupérer l'univers de l'utilisateur
 
-+ Endpoint: `/world/owned`
++ Endpoint: `/universe/owned`
 + Méthode: `GET`
 + Authentification par jeton
 + Aucun paramètre
@@ -88,12 +98,18 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Récupérer les univers rejoints par l'utilisateur
 
-+ Endpoint: `/world/joined`
++ Endpoint: `/universe/joined`
 + Méthode: `GET`
 + Authentification par jeton
 + Aucun paramètre
 + Aucun contenu
 + Réponse au format JSON: une liste d'univers ayant un champ `Name` et un champ `Id`.
 
+### Supprimer un univers
 
-
++ Endpoint: `/universe/owned`
++ Méthode: `DELETE`
++ Authentification par jeton
++ Aucun paramètre
++ Aucun contenu
++ Aucune réponse (un statut de 204 indique le succès)
