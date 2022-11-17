@@ -57,7 +57,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Déconnexion
 
-+ Endpoint: `/account/logout`
++ Endpoint: `/account/signout`
 + Méthode: `POST`
 + Authentification par jeton
 + Aucun paramètre
