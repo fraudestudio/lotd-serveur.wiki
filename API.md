@@ -93,8 +93,8 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Authentification par jeton
 + Aucun paramètre
 + Aucun contenu
-+ Réponse au format JSON: un champ `Id` qui contient -1 si l'utilisateur n'a pas créé
-  d'univers et un champ `Name`
++ Réponse au format JSON: un champ `Id` (qui est `null` si l'utilisateur n'a pas créé
+  d'univers) et un champ `Name`
 
 ### Récupérer les univers rejoints par l'utilisateur
 
