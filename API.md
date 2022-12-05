@@ -68,7 +68,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Créer un univers
 
-+ Endpoint: `/universe/create`
++ Endpoint: `/universe`
 + Méthode `POST`
 + Authentification par jeton
 + Aucun paramètre
@@ -113,3 +113,27 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Aucun paramètre
 + Aucun contenu
 + Aucune réponse (un statut de 204 indique le succès)
+
+### Récupérer les informations d'un univers
+
++ Endpoint: `/universe/[id de l'univers]`
++ Méthode: `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu: Mot de passe de l'univers si nécessaire
++ Réponse au format JSON: les champs `Id`, `Name` et `Private`, et un
+  champ `Town` contenant l'id du village de l'utilisateur dans cet
+  univers, si il en a un.
+
+
+## Villages
+
+### Créer un village
+
++ Endpoint: `/town`
++ Méthode `POST`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu au format JSON: un champ `Name`, un champ `Race`, et un champ
+  `Password` optionnel
++ Aucune réponse (un statut de 201 indique le succès)
