@@ -84,7 +84,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Aucun paramètre
 + Aucun contenu
 + Réponse au format JSON: une liste d'univers ayant un champ `Name`, un champ `Id`
-  et un champ `Private` qui indique si l'univers a un mot de passe
+  et un champ `HasPassword` qui indique si l'univers a un mot de passe
 
 ### Récupérer l'univers de l'utilisateur
 
@@ -121,7 +121,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Authentification par jeton
 + Aucun paramètre
 + Contenu: Mot de passe de l'univers si nécessaire
-+ Réponse au format JSON: les champs `Id`, `Name` et `Private`, et un
++ Réponse au format JSON: les champs `Id`, `Name` et `HasPassword`, et un
   champ `Town` contenant l'id du village de l'utilisateur dans cet
   univers, si il en a un.
 
