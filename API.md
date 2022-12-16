@@ -167,10 +167,116 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Créer un village
 
-+ Endpoint: `/town`
++ Endpoint: `create`
 + Méthode `POST`
 + Authentification par jeton
 + Aucun paramètre
-+ Contenu au format JSON: un champ `Name`, un champ `Race`, et un champ
++ Contenu au format JSON: un champ `IdUnivers`, un champ `Race`, et un champ
   `Password` optionnel
 + Aucune réponse (un statut de 201 indique le succès)
+
+### Avoir le nom du village
+
++ Endpoint: `[idVillage]/name`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ `Name`
+
+### Initialiser les bâtiments
+
++ Endpoint: `[idVillage]/init`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléen 
+
+
+### Avoir le niveau des bâtiments
+
++ Endpoint: `[idVillage]/level`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ 'Key' qui contient le nom du bâtiment, un Champ Value qui contient le niveau 
+
+### Savoir si un bâtiment est en construction
+
++ Endpoint: `[idVill]/[building]/construction/get`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléen 
+
+### Mettre un bâtiment en construction
+
++ Endpoint: `[idVill]/[building]/construction/set"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléen 
+
+### Remplacer les ressources
+
++ Endpoint: `[idVill]/ressources/set"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléen 
+
+### Récupérer les ressources
+
++ Endpoint: `[idVill]/ressources/get`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ 'Or', un champ 'Bois et un champ 'Pierre', qui contiennent tous leurs quantités respectives
+
+### Récupérer le temps de construction
+
++ Endpoint: `[idVill]/[building]/construction/gettime`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: le temps
+
+### Améliorer un bâtiment
+
++ Endpoint: `[idVill]/[building]/construction/up`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléens 
+
+### Créer un personnage
++ Endpoint: `[idVill]/character/create"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un booléens 
+
+### Récupérer un perosnnage
+
++ Endpoint: `character/get/[idPerso]"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ 'ID', 'Level', 'PV', 'PV_MAX', 'Name', 'PA_MAX', 'PM_MAX', 'IMG', 'ID_VILLAGE', 'CLASSE', 'RACE, 'ID_EQUIPEMENT' 
+
+### Récupérer un équipement
+
++ Endpoint: `character/equipement/get/[idEquipement]"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ 'ID', 'LevelWeapon', 'LevelArmor', 'ImgWeapon', 'ImgArmor', 'BonusWeapon', 'BonusArmor'
+
+### Récupérer un équipement
+
++ Endpoint: `[idVillage]/character/get"`
++ Méthode `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Réponse au format JSON: un champ 'ID', 'Level', 'PV', 'PV_MAX', 'Name', 'PA_MAX', 'PM_MAX', 'IMG', 'ID_VILLAGE', 'CLASSE', 'RACE, 'ID_EQUIPEMENT' 
+
+
