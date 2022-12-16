@@ -125,6 +125,24 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
   champ `Town` contenant l'id du village de l'utilisateur dans cet
   univers, si il en a un.
 
+### Savoir si un village existe
+
++ Endpoint: `[HasVillage]`
++ Méthode: `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu: Si le joueur a un village, revoie son ID, sinon rien
++ Réponse au format JSON: le champ `Town`
+
+
+### Savoir si un village existe
+
++ Endpoint: `faction/[HasVillage]`
++ Méthode: `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu: Si le joueur a un village, revoie son ID, sinon rien
++ Réponse au format JSON: le champ `MajorityFaction`
 
 ## Villages
 
