@@ -127,7 +127,7 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 
 ### Savoir si un village existe
 
-+ Endpoint: `[HasVillage]`
++ Endpoint: `[idUnivers]`
 + Méthode: `GET`
 + Authentification par jeton
 + Aucun paramètre
@@ -135,14 +135,33 @@ https://info-dij-sae0001.iut21.u-bourgogne.fr/api
 + Réponse au format JSON: le champ `Town`
 
 
-### Savoir si un village existe
+### Avoir la fonction majoritaire
 
-+ Endpoint: `faction/[HasVillage]`
++ Endpoint: `faction/[idUnivers]`
 + Méthode: `GET`
 + Authentification par jeton
 + Aucun paramètre
 + Contenu: Si le joueur a un village, revoie son ID, sinon rien
 + Réponse au format JSON: le champ `MajorityFaction`
+
+### Avoir le compte des villages
+
++ Endpoint: `count/[idUnivers]`
++ Méthode: `GET`
++ Authentification par jeton
++ Aucun paramètre
++ Contenu: Si le joueur a un village, revoie son ID, sinon rien
++ Réponse au format JSON: le champ `MajorityFaction`
+
+### Savoir si on peut avoir accès à l'univers
+
++ Endpoint: `access/[idUnivers]`
++ Méthode: `POST`
++ Authentification par jeton
++ id de l'univers, le mot de passe
++ Contenu: Si le joueur a un village, revoie son ID, sinon rien
++ Réponse au format JSON: le champ `MajorityFaction`
+
 
 ## Villages
 
